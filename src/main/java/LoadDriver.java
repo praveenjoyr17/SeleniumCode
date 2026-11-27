@@ -1,8 +1,11 @@
+import java.time.Duration;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
@@ -26,7 +29,7 @@ public class LoadDriver {
 	}
 	
     @Test
-	public void LoginTest() throws InterruptedException
+	public void LoginTest() 
 	{
 		driver.findElement(By.id("user-name")).sendKeys("standard_user");
 		driver.findElement(By.id("password")).sendKeys("secret_sauce");
@@ -36,12 +39,16 @@ public class LoadDriver {
 	}
 	
     
-    @Test
-    public void AddtoCart() throws InterruptedException
+    @AfterTest
+    public void AddtoCart()  
 	{
     	
-		driver.findElement(By.name("add-to-cart-sauce-labs-backpack")).click();
+    	WebDriverWait  wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+    	
+    	WebElement sbtm = wait.until( ExpectedConditions.elementToBeClickable(By.id("add-to-cart-sauce-labs-backpack")));
 
+    	sbtm.click();
+    	
 		driver.findElement(By.xpath("//a[contains(@class,'shopping_cart_link') and contains(@aria-label,'Cart, 1 items')]")).click();;
 
     
