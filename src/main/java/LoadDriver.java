@@ -6,13 +6,38 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
+import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterTest;
+import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
+
+import com.aventstack.extentreports.ExtentReports;
+import com.aventstack.extentreports.ExtentTest;
+import com.aventstack.extentreports.reporter.ExtentSparkReporter;
+import com.aventstack.extentreports.reporter.configuration.Theme;
 
 public class LoadDriver {
 
 	WebDriver driver;
+	public ExtentSparkReporter htmlReporter;
+	static ExtentReports extent;
+	static ExtentTest test;
+
+	
+	@BeforeClass()
+	public void extentReportSetup() {
+		//location of the extent report
+		htmlReporter = new ExtentSparkReporter("C:\\Users\\Praveen Joy\\eclipse-workspace\\SeleniumJava\\test-output\\ExtentReport.html");		
+		extent = new ExtentReports();  //create object of ExtentReports
+		extent.createTest("LoadDriver");
+	    
+	htmlReporter.config().setTheme(Theme.DARK);
+		
+		extent.attachReporter(htmlReporter);
+		
+	}
+
 	
     @BeforeTest
 	public void setup() {
@@ -54,27 +79,11 @@ public class LoadDriver {
     
 	}
     
-    @AfterTest
-    public void Checkout()
-	{
-    	
-    	
-		/*
-		 * Actions actions = new Actions(driver);
-		 * 
-		 * 
-		 * WebElement element = driver.findElement(By.linkText("Ok"));
-		 * 
-		 * actions.moveToElement(element).click().build().perform();
-		 */
    
+    @AfterClass()
+    public static void endTest()
+    {
     	
-    	
-	}
-	
-    
-    
-    
-    
-    
-}
+    	extent.flush();
+    }
+    }

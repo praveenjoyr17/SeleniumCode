@@ -1,29 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-27T17:48:37 IST" name="Default suite" finished-at="2026-11-27T17:48:39 IST" duration-ms="1885">
+  <suite started-at="2026-12-01T20:21:11 IST" name="CrossBrowserSuite" finished-at="2026-12-01T20:21:15 IST" duration-ms="3207">
     <groups>
     </groups>
-    <test started-at="2026-11-27T17:48:37 IST" name="Default test" finished-at="2026-11-27T17:48:39 IST" duration-ms="1885">
+    <test started-at="2026-12-01T20:21:11 IST" name="FirefoxTest" finished-at="2026-12-01T20:21:15 IST" duration-ms="3203">
       <class name="LoadDriver">
-        <test-method is-config="true" signature="setup()[pri:0, instance:LoadDriver@5bda8e08]" started-at="2026-11-27T17:48:37 IST" name="setup" finished-at="2026-11-27T17:48:38 IST" duration-ms="1513" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:LoadDriver@45b4c3a9]" started-at="2026-12-01T20:21:12 IST" name="setup" finished-at="2026-12-01T20:21:13 IST" duration-ms="1996" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="LoginTest()[pri:0, instance:LoadDriver@5bda8e08]" started-at="2026-11-27T17:48:38 IST" name="LoginTest" finished-at="2026-11-27T17:48:38 IST" duration-ms="167" status="PASS">
+        <test-method is-config="true" signature="extentReportSetup()[pri:0, instance:LoadDriver@45b4c3a9]" started-at="2026-12-01T20:21:13 IST" name="extentReportSetup" finished-at="2026-12-01T20:21:14 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extentReportSetup -->
+        <test-method signature="LoginTest()[pri:0, instance:LoadDriver@45b4c3a9]" started-at="2026-12-01T20:21:14 IST" name="LoginTest" finished-at="2026-12-01T20:21:14 IST" duration-ms="262" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LoginTest -->
-        <test-method is-config="true" signature="AddtoCart()[pri:0, instance:LoadDriver@5bda8e08]" started-at="2026-11-27T17:48:38 IST" name="AddtoCart" finished-at="2026-11-27T17:48:39 IST" duration-ms="177" status="PASS">
+        <test-method is-config="true" signature="endTest()[pri:0, instance:LoadDriver@45b4c3a9]" started-at="2026-12-01T20:21:14 IST" name="endTest" finished-at="2026-12-01T20:21:15 IST" duration-ms="557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTest -->
+        <test-method is-config="true" signature="AddtoCart()[pri:0, instance:LoadDriver@45b4c3a9]" started-at="2026-12-01T20:21:15 IST" name="AddtoCart" finished-at="2026-12-01T20:21:15 IST" duration-ms="153" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- AddtoCart -->
-        <test-method is-config="true" signature="Checkout()[pri:0, instance:LoadDriver@5bda8e08]" started-at="2026-11-27T17:48:39 IST" name="Checkout" finished-at="2026-11-27T17:48:39 IST" duration-ms="0" status="PASS">
+      </class> <!-- LoadDriver -->
+    </test> <!-- FirefoxTest -->
+    <test started-at="2026-12-01T20:21:11 IST" name="ChromeTest" finished-at="2026-12-01T20:21:15 IST" duration-ms="3203">
+      <class name="LoadDriver">
+        <test-method is-config="true" signature="setup()[pri:0, instance:LoadDriver@2aceadd4]" started-at="2026-12-01T20:21:12 IST" name="setup" finished-at="2026-12-01T20:21:13 IST" duration-ms="1980" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- Checkout -->
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="extentReportSetup()[pri:0, instance:LoadDriver@2aceadd4]" started-at="2026-12-01T20:21:13 IST" name="extentReportSetup" finished-at="2026-12-01T20:21:14 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extentReportSetup -->
+        <test-method signature="LoginTest()[pri:0, instance:LoadDriver@2aceadd4]" started-at="2026-12-01T20:21:14 IST" name="LoginTest" finished-at="2026-12-01T20:21:14 IST" duration-ms="285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="endTest()[pri:0, instance:LoadDriver@2aceadd4]" started-at="2026-12-01T20:21:14 IST" name="endTest" finished-at="2026-12-01T20:21:15 IST" duration-ms="534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTest -->
+        <test-method is-config="true" signature="AddtoCart()[pri:0, instance:LoadDriver@2aceadd4]" started-at="2026-12-01T20:21:15 IST" name="AddtoCart" finished-at="2026-12-01T20:21:15 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddtoCart -->
       </class> <!-- LoadDriver -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2026-12-01T20:21:11 IST" name="EdgeTest" finished-at="2026-12-01T20:21:15 IST" duration-ms="3207">
+      <class name="LoadDriver">
+        <test-method is-config="true" signature="setup()[pri:0, instance:LoadDriver@1190200a]" started-at="2026-12-01T20:21:12 IST" name="setup" finished-at="2026-12-01T20:21:13 IST" duration-ms="1949" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="extentReportSetup()[pri:0, instance:LoadDriver@1190200a]" started-at="2026-12-01T20:21:13 IST" name="extentReportSetup" finished-at="2026-12-01T20:21:14 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extentReportSetup -->
+        <test-method signature="LoginTest()[pri:0, instance:LoadDriver@1190200a]" started-at="2026-12-01T20:21:14 IST" name="LoginTest" finished-at="2026-12-01T20:21:14 IST" duration-ms="285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="endTest()[pri:0, instance:LoadDriver@1190200a]" started-at="2026-12-01T20:21:14 IST" name="endTest" finished-at="2026-12-01T20:21:15 IST" duration-ms="538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTest -->
+        <test-method is-config="true" signature="AddtoCart()[pri:0, instance:LoadDriver@1190200a]" started-at="2026-12-01T20:21:15 IST" name="AddtoCart" finished-at="2026-12-01T20:21:15 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddtoCart -->
+      </class> <!-- LoadDriver -->
+    </test> <!-- EdgeTest -->
+  </suite> <!-- CrossBrowserSuite -->
 </testng-results>

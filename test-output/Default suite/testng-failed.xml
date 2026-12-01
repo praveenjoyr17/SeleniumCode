@@ -5,9 +5,11 @@
     <classes>
       <class name="LoadDriver">
         <methods>
+          <include name="extentReportSetup"/>
           <include name="setup"/>
-          <include name="Checkout"/>
+          <include name="endTest"/>
           <include name="AddtoCart"/>
+          <include name="LoginTest"/>
         </methods>
       </class> <!-- LoadDriver -->
     </classes>
